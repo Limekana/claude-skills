@@ -1,0 +1,9 @@
+{
+  "name": "night-shift",
+  "version": "1.0.0",
+  "description": "Lets Claude work alone for a set time, within your usage limits, and leaves you a report.",
+  "author": { "name": "Limekana", "url": "https://github.com/Limekana" },
+  "repository": "https://github.com/Limekana/claude-skills",
+  "license": "MIT",
+  "keywords": ["unsupervised", "overnight", "planning", "usage-limits"]
+}

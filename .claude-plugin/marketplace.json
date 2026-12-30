@@ -1,0 +1,12 @@
+{
+  "name": "limekana",
+  "description": "Skills for Claude Code by Limekana",
+  "owner": { "name": "Limekana" },
+  "plugins": [
+    {
+      "name": "night-shift",
+      "source": "./plugins/night-shift",
+      "description": "Lets Claude work alone for a set time, within your usage limits, and leaves you a report."
+    }
+  ]
+}
