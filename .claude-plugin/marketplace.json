@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "night-shift",
-      "source": "./plugins/night-shift",
+      "source": "./skills/night-shift",
       "description": "Lets Claude work alone for a set time, within your usage limits, and leaves you a report."
     }
   ]
