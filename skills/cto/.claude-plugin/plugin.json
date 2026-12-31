@@ -1,0 +1,17 @@
+{
+  "name": "cto",
+  "version": "1.0.0",
+  "description": "Plans, reviews and releases your project like a CTO would, and asks before anything that others will see.",
+  "author": {
+    "name": "Limekana",
+    "url": "https://github.com/Limekana"
+  },
+  "repository": "https://github.com/Limekana/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "code-review",
+    "release",
+    "project-management"
+  ]
+}

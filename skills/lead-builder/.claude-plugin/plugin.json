@@ -1,0 +1,17 @@
+{
+  "name": "lead-builder",
+  "version": "1.0.0",
+  "description": "Turns bugs, issues and plans into tested changes that are ready to merge, with a design before code.",
+  "author": {
+    "name": "Limekana",
+    "url": "https://github.com/Limekana"
+  },
+  "repository": "https://github.com/Limekana/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "bug-fixing",
+    "pull-requests",
+    "testing",
+    "subagents"
+  ]
+}

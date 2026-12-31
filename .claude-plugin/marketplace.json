@@ -7,6 +7,16 @@
       "name": "night-shift",
       "source": "./skills/night-shift",
       "description": "Lets Claude work alone for a set time, within your usage limits, and leaves you a report."
+    },
+    {
+      "name": "cto",
+      "source": "./skills/cto",
+      "description": "Plans, reviews and releases your project like a CTO would, and asks before anything that others will see."
+    },
+    {
+      "name": "lead-builder",
+      "source": "./skills/lead-builder",
+      "description": "Turns bugs, issues and plans into tested changes that are ready to merge, with a design before code."
     }
   ]
 }
